@@ -20,16 +20,63 @@ O **BBC micro:bit** é uma pequena placa programável criada para ensinar pensam
 
 ## 🧩 Conceitos Fundamentais no MakeCode
 
-1. **Eventos (Gaveta Básico / Entrada):** Definem **quando** uma ação acontece.
-   * `ao iniciar`: Executa apenas **1 vez** quando o micro:bit é ligado.
-   * `sempre`: Repete os blocos continuamente em loop enquanto a placa estiver ligada.
-   * `no botão A pressionado` / `em agitar`: Executa somente quando a pessoa interage com a placa.
-2. **Variáveis (Gaveta Variáveis):** Funcionam como **"caixinhas de memória"** com um nome (ex: `pontos`, `cliques`, `dado`) que guardam um número que pode mudar durante o programa (`definir` ou `alterar`).
-3. **Condicionais (Gaveta Lógica):** Permitem que o micro:bit **tome decisões** usando a estrutura **`se ... então ... senão`**.
+## 🎨 Guia Completo das Gavetas do MakeCode
 
+No editor MakeCode, os blocos são separados por cores conforme a sua função. Veja o que cada gaveta faz e os blocos mais utilizados em sala de aula:
+
+### 🔵 Básico (Tela, Tempo e Fluxo)
+* **`ao iniciar`**: Roda os blocos apenas **1 vez** quando a placa é ligada.
+* **`sempre`**: Repete os blocos continuamente enquanto o micro:bit estiver ligado.
+* **`mostrar número`**: Exibe um número ou o valor de uma variável na tela.
+* **`mostrar string`**: Exibe uma palavra ou frase rolando nos LEDs.
+* **`mostrar ícone`**: Mostra desenhos prontos (coração, carinha, certo, errado).
+* **`mostrar leds`**: Permite criar desenhos personalizados acendendo LEDs específicos na grade 5x5.
+* **`pausa (ms)`**: Faz o programa esperar um tempo (`1000 ms` = `1 segundo`).
+* **`limpar tela`**: Apaga todos os LEDs acesos.
+
+### 🩷 Entrada (Botões e Sensores)
+* **`no botão [A] pressionado`**: Executa quando o botão A, B ou A+B é apertado.
+* **`em [agitar]`**: Executa quando a placa é sacudida ou inclinada.
+* **`temperatura (°C)`**: Lê a temperatura ambiente atual.
+* **`nível de luz`**: Mede a claridade do ambiente (`0` a `255`).
+* **`nível de som`**: Mede o barulho captado pelo microfone (`0` a `255`, versão V2).
+
+### 🟠 Música (Sons e Melodias)
+* **`tocar melodia`**: Toca uma música curta ou efeito pronto (vitória, erro, alerta).
+* **`tocar tom`**: Toca uma nota musical específica pela duração escolhida.
+* **`iniciar som`**: Reproduz efeitos expressivos como risada ou sirene (versão V2).
+
+### 🟣 LED (Controle Ponto a Ponto)
+* **`plotar x y`**: Acende um único LED na coluna `x` e linha `y` (`0` a `4`).
+* **`desplotar x y`**: Apaga um único LED na coordenada escolhida.
+* **`ajustar brilho`**: Controla a intensidade da luz dos LEDs (`0` a `255`).
+
+### 🌸 Rádio (Comunicação sem Fio)
+* **`rádio definir grupo`**: Coloca as placas no mesmo canal (`0` a `255`) para conversarem.
+* **`rádio enviar número`**: Envia um número sem fio para outros micro:bits do grupo.
+* **`ao receber número`**: Executa uma ação quando recebe um número de outra placa.
+
+### 🟢 Laços / Loops (Repetições)
+* **`repita [4] vezes`**: Repete os blocos internos exatamente o número de vezes definido.
+* **`enquanto ... faça`**: Repete os blocos enquanto uma condição continuar verdadeira.
+
+### 🔷 Lógica (Decisões e Comparações)
+* **`se ... então`**: Executa uma ação apenas se o teste for verdadeiro.
+* **`se ... então ... senão`**: Escolhe entre dois caminhos (um se for verdadeiro, outro se for falso).
+* **`=` / `>` / `<`**: Compara valores (igual, maior que, menor que).
+* **`e` / `ou`**: Combina duas condições no mesmo teste.
+
+### 🔴 Variáveis (Memória do Programa)
+* **`definir [variável] para [0]`**: Guarda um valor fixo na variável (ex: zerar placar).
+* **`alterar [variável] por [1]`**: Soma (`+1`) ou subtrai (`-1`) ao valor atual da variável.
+* **`[variável]`**: Bloco oval que entrega o número guardado na memória.
+
+### 🟪 Matemática (Cálculos e Sorteios)
+* **`+` / `-` / `×` / `÷`**: Realiza operações matemáticas básicas.
+* **`escolher aleatório [1] até [6]`**: Sorteia um número dentro do intervalo escolhido.
 ---
 
-## 🎯 Quiz Rápido (Versão GitHub)
+## 🎯 Quiz Rápido 
 
 Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:bit vai fazer!
 
