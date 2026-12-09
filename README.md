@@ -1,31 +1,31 @@
 <style>
   body {
-    background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 50%, #ede9fe 100%) !important;
+    background: linear-gradient(135deg, #fefce8 0%, #fef3c7 50%, #fde68a 100%) !important;
     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
-    color: #1e293b !important;
+    color: #1f2937 !important;
   }
 
   /* Banner principal do topo */
   .page-header {
-    background: linear-gradient(120deg, #312e81 0%, #4f46e5 55%, #0284c7 100%) !important;
+    background: linear-gradient(120deg, #09090b 0%, #18181b 55%, #27272a 100%) !important;
     padding: 3.5rem 2rem !important;
-    box-shadow: 0 8px 24px rgba(49, 46, 129, 0.25) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
   }
 
-  /* Título gigante e branco no banner */
+  /* Título gigante e amarelo no banner */
   .project-name {
-    color: #ffffff !important;
+    color: #facc15 !important;
     font-size: 3.2rem !important;
     font-weight: 800 !important;
     letter-spacing: -0.02em !important;
-    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.25) !important;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45) !important;
     border: none !important;
     margin-bottom: 0.6rem !important;
   }
 
   /* Subtítulo claro e legível */
   .project-tagline {
-    color: #e0e7ff !important;
+    color: #fef9c3 !important;
     font-size: 1.35rem !important;
     font-weight: 400 !important;
     opacity: 0.95 !important;
@@ -34,8 +34,9 @@
     margin: 0 auto !important;
   }
 
-  /* Esconde o botão "View on GitHub" para ficar limpo para as professoras */
-  .page-header .btn {
+  /* Esconde o botão "View on GitHub" e o rodapé para ficar limpo para as professoras */
+  .page-header .btn,
+  .site-footer {
     display: none !important;
   }
 
@@ -46,29 +47,29 @@
     margin: 32px auto !important;
     padding: 40px 48px !important;
     border-radius: 24px !important;
-    box-shadow: 0 12px 32px rgba(30, 41, 59, 0.10) !important;
-    border: 1px solid #c7d2fe !important;
+    box-shadow: 0 12px 32px rgba(24, 24, 27, 0.12) !important;
+    border: 1px solid #f59e0b !important;
   }
 
   .main-content h1 {
     font-size: 2.1rem !important;
-    color: #312e81 !important;
-    border-bottom: 2px solid #c7d2fe !important;
+    color: #18181b !important;
+    border-bottom: 2px solid #f59e0b !important;
     padding-bottom: 10px !important;
   }
 
   .main-content h2 {
-    color: #1e1b4b !important;
-    border-bottom: 2px solid #c7d2fe !important;
+    color: #18181b !important;
+    border-bottom: 2px solid #fbbf24 !important;
     padding-bottom: 8px !important;
   }
 
   .main-content h3 {
-    background-color: #e8eeff !important;
-    color: #1e1b4b !important;
+    background-color: #fef3c7 !important;
+    color: #18181b !important;
     padding: 10px 16px !important;
     border-radius: 12px !important;
-    border-left: 5px solid #4f46e5 !important;
+    border-left: 5px solid #d97706 !important;
   }
 
   img {
@@ -78,8 +79,8 @@
   }
 
   details {
-    background-color: #ecfdf5 !important;
-    border: 1px solid #a7f3d0 !important;
+    background-color: #fefce8 !important;
+    border: 1px solid #f59e0b !important;
     border-radius: 12px !important;
     padding: 12px 16px !important;
     margin-top: 10px !important;
@@ -88,12 +89,7 @@
   summary {
     cursor: pointer !important;
     font-weight: 600 !important;
-    color: #065f46 !important;
-  }
-
-  .page-header .btn,
-  .site-footer {
-  display: none !important;
+    color: #78350f !important;
   }
 </style>
 
