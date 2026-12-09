@@ -1,32 +1,31 @@
 <style>
   body {
-    background: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 50%, #ecfeff 100%) !important;
+    background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 50%, #ede9fe 100%) !important;
     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
     color: #1e293b !important;
   }
   .markdown-body {
-    background-color: #ffffff !important;
+    background-color: #f4f7ff !important;
     max-width: 860px !important;
     margin: 32px auto !important;
     padding: 40px 48px !important;
     border-radius: 24px !important;
-    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08) !important;
-    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 12px 32px rgba(30, 41, 59, 0.10) !important;
+    border: 1px solid #c7d2fe !important;
   }
-  /* Esconde o título duplicado "guia-microbit" que o tema padrão coloca no topo */
   .markdown-body > h1:first-child {
     display: none !important;
   }
   h1, h2 {
-    color: #0f172a !important;
-    border-bottom: 2px solid #e0e7ff !important;
+    color: #1e1b4b !important;
+    border-bottom: 2px solid #c7d2fe !important;
     padding-bottom: 8px !important;
   }
   h3 {
-    background-color: #f8fafc !important;
+    background-color: #e8eeff !important;
     padding: 10px 16px !important;
     border-radius: 12px !important;
-    border-left: 5px solid #6366f1 !important;
+    border-left: 5px solid #4f46e5 !important;
   }
   img {
     border-radius: 14px !important;
@@ -34,8 +33,8 @@
     margin: 12px 0 !important;
   }
   details {
-    background-color: #f0fdf4 !important;
-    border: 1px solid #bbf7d0 !important;
+    background-color: #ecfdf5 !important;
+    border: 1px solid #a7f3d0 !important;
     border-radius: 12px !important;
     padding: 12px 16px !important;
     margin-top: 10px !important;
@@ -43,7 +42,7 @@
   summary {
     cursor: pointer !important;
     font-weight: 600 !important;
-    color: #166534 !important;
+    color: #065f46 !important;
   }
 </style>
 
@@ -130,7 +129,7 @@ No editor MakeCode, os blocos são separados por cores conforme a sua função. 
 
 <img src="imagens/gaveta entrada.jpeg" alt="Gaveta Entrada" width="240">
 
-### 🟠 Música (Sons e Melodias)
+### 🔴 Música (Sons e Melodias)
 * **`tocar melodia`**: Toca uma música curta ou efeito pronto (vitória, erro, alerta).
 * **`tocar tom`**: Toca uma nota musical específica pela duração escolhida.
 * **`iniciar som`**: Reproduz efeitos expressivos como risada ou sirene (versão V2).
@@ -141,7 +140,7 @@ No editor MakeCode, os blocos são separados por cores conforme a sua função. 
 * **`plotar x y`**: Acende um único LED na coluna `x` e linha `y` (`0` a `4`).
 * **`desplotar x y`**: Apaga um único LED na coordenada escolhida.
 * **`ajustar brilho`**: Controla a intensidade da luz dos LEDs (`0` a `255`).
-* 
+  
 <img src="imagens/gaveta LED.jpeg" alt="Gaveta LED" width="240">
 
 ### 🌸 Rádio (Comunicação sem Fio)
