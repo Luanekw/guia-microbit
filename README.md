@@ -1,49 +1,94 @@
 <style>
   body {
-    background: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 50%, #ecfeff 100%) !important;
+    background: linear-gradient(135deg, #dbeafe 0%, #e0e7ff 50%, #ede9fe 100%) !important;
     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
     color: #1e293b !important;
   }
-  .markdown-body {
+
+  /* Banner principal do topo */
+  .page-header {
+    background: linear-gradient(120deg, #312e81 0%, #4f46e5 55%, #0284c7 100%) !important;
+    padding: 3.5rem 2rem !important;
+    box-shadow: 0 8px 24px rgba(49, 46, 129, 0.25) !important;
+  }
+
+  /* Título gigante e branco no banner */
+  .project-name {
+    color: #ffffff !important;
+    font-size: 3.2rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em !important;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.25) !important;
+    border: none !important;
+    margin-bottom: 0.6rem !important;
+  }
+
+  /* Subtítulo claro e legível */
+  .project-tagline {
+    color: #e0e7ff !important;
+    font-size: 1.35rem !important;
+    font-weight: 400 !important;
+    opacity: 0.95 !important;
+    border: none !important;
+    max-width: 720px !important;
+    margin: 0 auto !important;
+  }
+
+  /* Esconde o botão "View on GitHub" para ficar limpo para as professoras */
+  .page-header .btn {
+    display: none !important;
+  }
+
+  /* Área principal de leitura */
+  .main-content {
     background-color: #ffeed0 !important;
-    max-width: 860px !important;
+    max-width: 880px !important;
     margin: 32px auto !important;
     padding: 40px 48px !important;
     border-radius: 24px !important;
-    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08) !important;
-    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 12px 32px rgba(30, 41, 59, 0.10) !important;
+    border: 1px solid #c7d2fe !important;
   }
-  /* Esconde o título duplicado "guia-microbit" que o tema padrão coloca no topo */
-  .markdown-body > h1:first-child {
-    display: none !important;
+
+  .main-content h1 {
+    font-size: 2.1rem !important;
+    color: #312e81 !important;
+    border-bottom: 2px solid #c7d2fe !important;
+    padding-bottom: 10px !important;
   }
-  h1, h2 {
-    color: #0f172a !important;
-    border-bottom: 2px solid #e0e7ff !important;
+
+  .main-content h2 {
+    color: #1e1b4b !important;
+    border-bottom: 2px solid #c7d2fe !important;
     padding-bottom: 8px !important;
   }
-  h3 {
-    background-color: #f8fafc !important;
+
+  .main-content h3 {
+    background-color: #e8eeff !important;
+    color: #1e1b4b !important;
     padding: 10px 16px !important;
     border-radius: 12px !important;
-    border-left: 5px solid #6366f1 !important;
+    border-left: 5px solid #4f46e5 !important;
   }
+
   img {
     border-radius: 14px !important;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important;
     margin: 12px 0 !important;
   }
+
   details {
-    background-color: #f0fdf4 !important;
-    border: 1px solid #bbf7d0 !important;
+    background-color: #ecfdf5 !important;
+    border: 1px solid #a7f3d0 !important;
     border-radius: 12px !important;
     padding: 12px 16px !important;
     margin-top: 10px !important;
   }
+
   summary {
     cursor: pointer !important;
     font-weight: 600 !important;
-    color: #166534 !important;
+    color: #065f46 !important;
   }
 </style>
 
