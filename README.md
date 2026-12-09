@@ -138,6 +138,8 @@ Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:b
 ![Desafio 1](imagens/quiz-01.png)
 > **Código:** `ao iniciar` mostra `"OI"` $\rightarrow$ `sempre` alterna entre coração grande e coração pequeno.
 
+<img src="imagens/desafio 1.jpeg" alt="desafio 1" width="240">
+
 **O que acontece ao ligar o micro:bit?**
 * A) Aparece apenas um coração piscando sem parar.
 * B) Aparece a palavra `"OI"` uma vez e depois o coração fica pulsando para sempre.
@@ -154,6 +156,9 @@ Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:b
 ### 2. Variáveis e Contadores
 ![Desafio 2](imagens/quiz-02.png)
 > **Código:** `ao iniciar` define `pontos` para `0`. `no botão A pressionado` altera `pontos` por `1` e mostra o número `pontos`.
+
+<img src="imagens/desafio 2.jpeg" alt="desafio 2" width="240">
+
 
 **Se alguém apertar o Botão A 4 vezes seguidas, o que aparece na tela?**
 * A) O número `4`
@@ -172,6 +177,8 @@ Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:b
 ![Desafio 3](imagens/quiz-03.png)
 > **Código:** `em agitar` define `moeda` para `escolher aleatório 1 até 2`. `se moeda = 1 então` mostra `"CARA"`, `senão` mostra `"COROA"`.
 
+<img src="imagens/desafio 3.jpeg" alt="desafio 3" width="240">
+
 **Se agitarmos a placa e o número sorteado for `2`, o que aparece na tela?**
 * A) `"CARA"`
 * B) `"COROA"`
@@ -188,6 +195,8 @@ Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:b
 ### 4. O Cofre Secreto
 ![Desafio 4](imagens/quiz-04.png)
 > **Código:** `ao iniciar` define `cliques` para `0`. `no botão A` altera `cliques` por `1`. `no botão B`: `se cliques = 5 então` mostra ícone Check (✅), `senão` mostra ícone X (❌) e define `cliques` para `0`.
+
+<img src="imagens/desafio 4.jpeg" alt="desafio 4" width="240">
 
 **Uma professora aperta o Botão A 3 vezes e depois aperta o Botão B. O que acontece?**
 * A) O cofre abre (✅).
