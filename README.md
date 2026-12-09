@@ -40,7 +40,7 @@
     width: 150px !important;
     height: 115px !important;
     margin: 0 auto 12px 0 !important;
-    background: url('imagens/logo-ninho.png') left center/contain no-repeat !important;
+    background: url('imagens/logo ninho.png') left center/contain no-repeat !important;
   }
 
   /* Em telas maiores (computador), coloca o logo flutuando à esquerda */
