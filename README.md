@@ -5,41 +5,58 @@
     color: #1f2937 !important;
   }
 
-  /* Banner principal do topo */
-  .page-header {
+.page-header {
     background: linear-gradient(120deg, #09090b 0%, #18181b 55%, #27272a 100%) !important;
-    padding: 3.5rem 2rem !important;
+    padding: 2.5rem 2rem !important;
+    border-bottom: 5px solid #facc15 !important;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
   }
 
-  /* Título gigante e amarelo no banner */
   .project-name {
     color: #facc15 !important;
-    font-size: 3.2rem !important;
+    font-size: 2.8rem !important;
     font-weight: 800 !important;
     letter-spacing: -0.02em !important;
     text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45) !important;
     border: none !important;
-    margin-bottom: 0.6rem !important;
+    margin-bottom: 0.5rem !important;
   }
 
-  .project-name::before {
-    content: "" !important;
-    display: block !important;
-    width: 240px !important;
-    height: 190px !important;
-    margin: 0 auto 16px auto !important;
-    background: url('imagens/logo ninho.png') center/contain no-repeat !important;
-  }
   /* Subtítulo claro e legível */
   .project-tagline {
     color: #fef9c3 !important;
-    font-size: 1.35rem !important;
+    font-size: 1.25rem !important;
     font-weight: 400 !important;
     opacity: 0.95 !important;
     border: none !important;
     max-width: 720px !important;
     margin: 0 auto !important;
+  }
+  
+  /* Logo alinhado no canto superior esquerdo do banner */
+  .page-header::before {
+    content: "" !important;
+    display: block !important;
+    width: 150px !important;
+    height: 115px !important;
+    margin: 0 auto 12px 0 !important;
+    background: url('imagens/logo-ninho.png') left center/contain no-repeat !important;
+  }
+
+  /* Em telas maiores (computador), coloca o logo flutuando à esquerda */
+  @media (min-width: 768px) {
+    .page-header {
+      position: relative !important;
+      padding-left: 210px !important;
+      padding-right: 210px !important;
+    }
+    .page-header::before {
+      position: absolute !important;
+      left: 32px !important;
+      top: 50% !important;
+      transform: translateY(-50%) !important;
+      margin: 0 !important;
+    }
   }
 
   /* Esconde o botão "View on GitHub" e o rodapé para ficar limpo para as professoras */
