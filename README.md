@@ -23,6 +23,14 @@
     margin-bottom: 0.6rem !important;
   }
 
+  .project-name::before {
+    content: "" !important;
+    display: block !important;
+    width: 240px !important;
+    height: 190px !important;
+    margin: 0 auto 16px auto !important;
+    background: url('imagens/Logo com Texto.png') center/contain no-repeat !important;
+  }
   /* Subtítulo claro e legível */
   .project-tagline {
     color: #fef9c3 !important;
