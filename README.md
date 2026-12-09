@@ -14,6 +14,8 @@ O **BBC micro:bit** é uma pequena placa programável criada para ensinar pensam
 * **Sensores Internos:** Termômetro (temperatura), bússola, sensor de luz e microfone/alto-falante (na versão V2).
 * **Pinos de Conexão (`0`, `1`, `2`, `3V`, `GND`):** Permitem ligar LEDs externos, sensores de distância, motores e materiais condutivos (como massinha ou papel alumínio).
 
+<img src="imagens/Micro bit.png" alt="Micro:bit" width="240">
+
 ---
 ## 💻 Onde programar? (Site Oficial)
 
@@ -27,6 +29,8 @@ Não é preciso instalar nenhum programa no computador. Toda a programação é 
 * **À esquerda (Simulador):** Mostra um micro:bit virtual que funciona em tempo real. Você pode testar tudo na tela antes mesmo de conectar a placa física.
 * **No meio (Gavetas de Blocos):** É a caixa de ferramentas colorida onde ficam os comandos separados por função.
 * **À direita (Área de Trabalho):** É o espaço branco onde você arrasta e encaixa os blocos como peças de quebra-cabeça.
+
+<img src="imagens/makecode.jpeg" alt="Makecode" width="240">
 
 ---
 
