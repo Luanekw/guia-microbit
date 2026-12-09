@@ -135,7 +135,7 @@ No editor MakeCode, os blocos são separados por cores conforme a sua função. 
 Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:bit vai fazer!
 
 ### 1. Eventos (`ao iniciar` vs `sempre`)
-![Desafio 1](imagens/quiz-01.png)
+Desafio 1
 > **Código:** `ao iniciar` mostra `"OI"` $\rightarrow$ `sempre` alterna entre coração grande e coração pequeno.
 
 <img src="imagens/desafio 1.jpeg" alt="desafio 1" width="240">
@@ -154,7 +154,7 @@ Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:b
 ---
 
 ### 2. Variáveis e Contadores
-![Desafio 2](imagens/quiz-02.png)
+Desafio 2
 > **Código:** `ao iniciar` define `pontos` para `0`. `no botão A pressionado` altera `pontos` por `1` e mostra o número `pontos`.
 
 <img src="imagens/desafio 2.jpeg" alt="desafio 2" width="240">
@@ -174,7 +174,7 @@ Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:b
 ---
 
 ### 3. Sorteio e Condicional (`se...então...senão`)
-![Desafio 3](imagens/quiz-03.png)
+Desafio 3
 > **Código:** `em agitar` define `moeda` para `escolher aleatório 1 até 2`. `se moeda = 1 então` mostra `"CARA"`, `senão` mostra `"COROA"`.
 
 <img src="imagens/desafio 3.jpeg" alt="desafio 3" width="240">
@@ -193,7 +193,7 @@ Observe os códigos em blocos na pasta `/imagens` e tente prever o que o micro:b
 ---
 
 ### 4. O Cofre Secreto
-![Desafio 4](imagens/quiz-04.png)
+Desafio 4
 > **Código:** `ao iniciar` define `cliques` para `0`. `no botão A` altera `cliques` por `1`. `no botão B`: `se cliques = 5 então` mostra ícone Check (✅), `senão` mostra ícone X (❌) e define `cliques` para `0`.
 
 <img src="imagens/desafio 4.jpeg" alt="desafio 4" width="240">
