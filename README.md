@@ -90,6 +90,11 @@
     font-weight: 600 !important;
     color: #065f46 !important;
   }
+
+  .page-header .btn,
+  .site-footer {
+  display: none !important;
+  }
 </style>
 
 
