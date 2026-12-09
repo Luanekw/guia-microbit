@@ -1,8 +1,6 @@
 # 🚀 Guia Prático: Primeiros Passos com o micro:bit
 
-Material de apoio criado para professoras iniciantes aprenderem lógica de programação em blocos com o **BBC micro:bit** de forma simples, visual e prática.
-
-🌐 **[Acesse aqui a versão interativa com Quiz com pontuação!](https://SEU-USUARIO.github.io/guia-microbit/)** *(substitua pelo seu link do GitHub Pages)*
+Material de apoio criado para auxiliar no aprendizado da lógica de programação em blocos com o **BBC micro:bit** de forma simples, visual e prática.
 
 ---
 
