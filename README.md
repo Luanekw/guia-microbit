@@ -32,6 +32,8 @@ No editor MakeCode, os blocos são separados por cores conforme a sua função. 
 * **`pausa (ms)`**: Faz o programa esperar um tempo (`1000 ms` = `1 segundo`).
 * **`limpar tela`**: Apaga todos os LEDs acesos.
 
+<img src="imagens/gaveta básica.jpeg" alt="Gaveta Básica" width="240">
+
 ### 🩷 Entrada (Botões e Sensores)
 * **`no botão [A] pressionado`**: Executa quando o botão A, B ou A+B é apertado.
 * **`em [agitar]`**: Executa quando a placa é sacudida ou inclinada.
@@ -39,24 +41,34 @@ No editor MakeCode, os blocos são separados por cores conforme a sua função. 
 * **`nível de luz`**: Mede a claridade do ambiente (`0` a `255`).
 * **`nível de som`**: Mede o barulho captado pelo microfone (`0` a `255`, versão V2).
 
+<img src="imagens/gaveta entrada.jpeg" alt="Gaveta Entrada" width="240">
+
 ### 🟠 Música (Sons e Melodias)
 * **`tocar melodia`**: Toca uma música curta ou efeito pronto (vitória, erro, alerta).
 * **`tocar tom`**: Toca uma nota musical específica pela duração escolhida.
 * **`iniciar som`**: Reproduz efeitos expressivos como risada ou sirene (versão V2).
 
+<img src="imagens/gaveta música.jpeg" alt="Gaveta Música" width="240">
+
 ### 🟣 LED (Controle Ponto a Ponto)
 * **`plotar x y`**: Acende um único LED na coluna `x` e linha `y` (`0` a `4`).
 * **`desplotar x y`**: Apaga um único LED na coordenada escolhida.
 * **`ajustar brilho`**: Controla a intensidade da luz dos LEDs (`0` a `255`).
+* 
+<img src="imagens/gaveta LED.jpeg" alt="Gaveta LED" width="240">
 
 ### 🌸 Rádio (Comunicação sem Fio)
 * **`rádio definir grupo`**: Coloca as placas no mesmo canal (`0` a `255`) para conversarem.
 * **`rádio enviar número`**: Envia um número sem fio para outros micro:bits do grupo.
 * **`ao receber número`**: Executa uma ação quando recebe um número de outra placa.
 
+<img src="imagens/gaveta radio.jpeg" alt="Gaveta Rádio" width="240">
+
 ### 🟢 Laços / Loops (Repetições)
 * **`repita [4] vezes`**: Repete os blocos internos exatamente o número de vezes definido.
 * **`enquanto ... faça`**: Repete os blocos enquanto uma condição continuar verdadeira.
+
+<img src="imagens/gaveta laços.jpeg" alt="Gaveta Repetições" width="240">
 
 ### 🔷 Lógica (Decisões e Comparações)
 * **`se ... então`**: Executa uma ação apenas se o teste for verdadeiro.
@@ -64,14 +76,21 @@ No editor MakeCode, os blocos são separados por cores conforme a sua função. 
 * **`=` / `>` / `<`**: Compara valores (igual, maior que, menor que).
 * **`e` / `ou`**: Combina duas condições no mesmo teste.
 
+<img src="imagens/gaveta lógica.jpeg" alt="Gaveta Lógica" width="240">
+
 ### 🔴 Variáveis (Memória do Programa)
 * **`definir [variável] para [0]`**: Guarda um valor fixo na variável (ex: zerar placar).
 * **`alterar [variável] por [1]`**: Soma (`+1`) ou subtrai (`-1`) ao valor atual da variável.
 * **`[variável]`**: Bloco oval que entrega o número guardado na memória.
 
+<img src="imagens/gaveta variável.jpeg" alt="Gaveta Variável" width="240">
+
 ### 🟪 Matemática (Cálculos e Sorteios)
 * **`+` / `-` / `×` / `÷`**: Realiza operações matemáticas básicas.
 * **`escolher aleatório [1] até [6]`**: Sorteia um número dentro do intervalo escolhido.
+
+<img src="imagens/gaveta matemática.jpeg" alt="Gaveta Matemática" width="240">
+
 ---
 
 ## 🎯 Quiz Rápido 
