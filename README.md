@@ -301,7 +301,7 @@ Desafio 4
 
 
 <div style="margin-top: 48px; padding: 32px 24px; background: linear-gradient(135deg, #09090b 0%, #18181b 100%); border-radius: 20px; border-top: 4px solid #facc15; text-align: center; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);">
-  <img src="imagens/logo-ninho.png" alt="Centro de Experimentação Ninho de Pardais" style="max-width: 240px; width: 100%; box-shadow: none !important; margin: 0 auto 14px auto !important; display: block;">
+  <img src="imagens/logo ninho.png" alt="Centro de Experimentação Ninho de Pardais" style="max-width: 240px; width: 100%; box-shadow: none !important; margin: 0 auto 14px auto !important; display: block;">
   <p style="color: #fef9c3; font-size: 1rem; margin: 0; line-height: 1.5;">
     Material desenvolvido no projeto <strong style="color: #facc15;">Ninho de Pardais</strong><br>
     <span style="font-size: 0.9rem; opacity: 0.9;">UTFPR — Campus Cornélio Procópio</span>
