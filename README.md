@@ -30,7 +30,7 @@ Não é preciso instalar nenhum programa no computador. Toda a programação é 
 * **No meio (Gavetas de Blocos):** É a caixa de ferramentas colorida onde ficam os comandos separados por função.
 * **À direita (Área de Trabalho):** É o espaço branco onde você arrasta e encaixa os blocos como peças de quebra-cabeça.
 
-<img src="imagens/makecode.jpeg" alt="Makecode" width="240">
+<img src="imagens/makecode.jpeg" alt="Makecode" width="1000">
 
 ---
 
@@ -157,7 +157,7 @@ Desafio 1
 Desafio 2
 > **Código:** `ao iniciar` define `pontos` para `0`. `no botão A pressionado` altera `pontos` por `1` e mostra o número `pontos`.
 
-<img src="imagens/desafio 2.jpeg" alt="desafio 2" width="240">
+<img src="imagens/desafio 2.jpeg" alt="desafio 2" width="300">
 
 
 **Se alguém apertar o Botão A 4 vezes seguidas, o que aparece na tela?**
@@ -177,7 +177,7 @@ Desafio 2
 Desafio 3
 > **Código:** `em agitar` define `moeda` para `escolher aleatório 1 até 2`. `se moeda = 1 então` mostra `"CARA"`, `senão` mostra `"COROA"`.
 
-<img src="imagens/desafio 3.jpeg" alt="desafio 3" width="240">
+<img src="imagens/desafio 3.jpeg" alt="desafio 3" width="400">
 
 **Se agitarmos a placa e o número sorteado for `2`, o que aparece na tela?**
 * A) `"CARA"`
@@ -196,7 +196,7 @@ Desafio 3
 Desafio 4
 > **Código:** `ao iniciar` define `cliques` para `0`. `no botão A` altera `cliques` por `1`. `no botão B`: `se cliques = 5 então` mostra ícone Check (✅), `senão` mostra ícone X (❌) e define `cliques` para `0`.
 
-<img src="imagens/desafio 4.jpeg" alt="desafio 4" width="240">
+<img src="imagens/desafio 4.jpeg" alt="desafio 4" width="500">
 
 **Uma professora aperta o Botão A 3 vezes e depois aperta o Botão B. O que acontece?**
 * A) O cofre abre (✅).
