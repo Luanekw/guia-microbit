@@ -5,16 +5,16 @@
     color: #1f2937 !important;
   }
 
-.page-header {
+  .page-header {
     background: linear-gradient(120deg, #09090b 0%, #18181b 55%, #27272a 100%) !important;
-    padding: 2.5rem 2rem !important;
+    padding: 3rem 2rem !important;
     border-bottom: 5px solid #facc15 !important;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
   }
 
   .project-name {
     color: #facc15 !important;
-    font-size: 2.8rem !important;
+    font-size: 3rem !important;
     font-weight: 800 !important;
     letter-spacing: -0.02em !important;
     text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45) !important;
@@ -22,7 +22,6 @@
     margin-bottom: 0.5rem !important;
   }
 
-  /* Subtítulo claro e legível */
   .project-tagline {
     color: #fef9c3 !important;
     font-size: 1.25rem !important;
@@ -32,34 +31,8 @@
     max-width: 720px !important;
     margin: 0 auto !important;
   }
-  
-  /* Logo alinhado no canto superior esquerdo do banner */
-  .page-header::before {
-    content: "" !important;
-    display: block !important;
-    width: 150px !important;
-    height: 115px !important;
-    margin: 0 auto 12px 0 !important;
-    background: url('imagens/logo ninho.png') left center/contain no-repeat !important;
-  }
 
-  /* Em telas maiores (computador), coloca o logo flutuando à esquerda */
-  @media (min-width: 768px) {
-    .page-header {
-      position: relative !important;
-      padding-left: 210px !important;
-      padding-right: 210px !important;
-    }
-    .page-header::before {
-      position: absolute !important;
-      left: 32px !important;
-      top: 50% !important;
-      transform: translateY(-50%) !important;
-      margin: 0 !important;
-    }
-  }
-
-  /* Esconde o botão "View on GitHub" e o rodapé para ficar limpo para as professoras */
+  /* Esconde o botão "View on GitHub" e o rodapé técnico */
   .page-header .btn,
   .site-footer {
     display: none !important;
@@ -325,3 +298,12 @@ Desafio 4
 <br>
 ✅ <b>Resposta: B</b> — A senha exige 5 cliques. Como havia apenas 3, a condição deu falso, exibiu o erro e zerou a tentativa.
 </details>
+
+
+<div style="margin-top: 48px; padding: 32px 24px; background: linear-gradient(135deg, #09090b 0%, #18181b 100%); border-radius: 20px; border-top: 4px solid #facc15; text-align: center; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);">
+  <img src="imagens/logo-ninho.png" alt="Centro de Experimentação Ninho de Pardais" style="max-width: 240px; width: 100%; box-shadow: none !important; margin: 0 auto 14px auto !important; display: block;">
+  <p style="color: #fef9c3; font-size: 1rem; margin: 0; line-height: 1.5;">
+    Material desenvolvido no projeto <strong style="color: #facc15;">Ninho de Pardais</strong><br>
+    <span style="font-size: 0.9rem; opacity: 0.9;">UTFPR — Campus Cornélio Procópio</span>
+  </p>
+</div>
