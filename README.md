@@ -15,8 +15,41 @@ O **BBC micro:bit** é uma pequena placa programável criada para ensinar pensam
 * **Pinos de Conexão (`0`, `1`, `2`, `3V`, `GND`):** Permitem ligar LEDs externos, sensores de distância, motores e materiais condutivos (como massinha ou papel alumínio).
 
 ---
+## 💻 Onde programar? (Site Oficial)
 
-## 🧩 Conceitos Fundamentais no MakeCode
+Não é preciso instalar nenhum programa no computador. Toda a programação é feita gratuitamente pelo navegador no editor oficial da Microsoft:
+
+1. Acesse o site: **[makecode.microbit.org](https://makecode.microbit.org/)**
+2. Clique no botão azul **Novo Projeto** (ou *New Project*), dê um nome para a sua atividade e clique em **Criar**.
+3. Se o site abrir em inglês, clique no ícone de **engrenagem (⚙️)** no canto superior direito, vá em **Language** e escolha **Português (Brasil)**.
+
+### Como a tela do MakeCode é dividida:
+* **À esquerda (Simulador):** Mostra um micro:bit virtual que funciona em tempo real. Você pode testar tudo na tela antes mesmo de conectar a placa física.
+* **No meio (Gavetas de Blocos):** É a caixa de ferramentas colorida onde ficam os comandos separados por função.
+* **À direita (Área de Trabalho):** É o espaço branco onde você arrasta e encaixa os blocos como peças de quebra-cabeça.
+
+---
+
+## 🧩 Como funciona a Lógica de Programação em Blocos?
+
+Programar nada mais é do que dar uma **sequência de instruções passo a passo** para o computador executar. No MakeCode, essa lógica funciona com três pilares principais:
+
+### 1. Eventos (O "Gatilho")
+O micro:bit fica esperando algo acontecer para agir. Todo programa começa com um bloco de evento (aqueles com o topo arredondado que envolvem outros blocos), como:
+* *"Quando a placa ligar (`ao iniciar`)..."*
+* *"Quando alguém apertar o botão A (`no botão A pressionado`)..."*
+
+### 2. Sequência (A Ordem Importa)
+Os blocos encaixados um embaixo do outro são lidos **de cima para baixo**, um de cada vez.
+* Se você colocar `mostrar ícone ❤️`, depois `pausa (ms) 1000` e depois `limpar tela`, o coração aparece por 1 segundo e apaga.
+* Se esquecer a `pausa`, o computador faz tudo tão rápido que o olho humano nem percebe o desenho piscando.
+
+### 3. Decisões e Repetições
+Para o programa ficar inteligente, usamos regras do dia a dia:
+* **Condicionais (`se ... então`):** Fazem a placa tomar decisões. *Exemplo: **Se** a temperatura for maior que 30, **então** mostre uma carinha triste.*
+* **Repetições / Laços (`sempre`, `repita`):** Evitam que você tenha que montar os mesmos blocos várias vezes quando quer que uma animação ou leitura de sensor aconteça continuamente.
+
+---
 
 ## 🎨 Guia Completo das Gavetas do MakeCode
 
